@@ -1,4 +1,4 @@
-# Xchilmii Alight Motion Panel v8.0
+# xchilmii Alight Motion v8.0
 
 ## Fitur Utama
 1. **Gratis & Tanpa Batas Kuota**: Semua pengguna langsung dapat membuat dan mengaktifkan Alight Motion VIP Pro tanpa batasan harian, tanpa kode VIP, dan tanpa payment gateway.
